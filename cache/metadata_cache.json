@@ -2409,11 +2409,11 @@
   "27b58beffba2e773": {
     "entry_key": "Simon2012-pe",
     "entry_title": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
-    "cached_at": "2026-12-01T11:22:21.165547",
+    "cached_at": "2026-12-09T19:11:10.598029",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Simon2012-pe | No DOI available | Title length: 87 chars | Authors: Simon, Felix, Nielsen, Rasmus Kleis... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-01T11:22:21.165557"
+    "last_failure_at": "2026-12-09T19:11:10.598039"
   },
   "320f29b1876c1657": {
     "entry_key": "Fenis2027-sv",
@@ -3095,11 +3095,11 @@
   "db0f972c7ed5152b": {
     "entry_key": "Hackenburg2026-ud",
     "entry_title": "AI systems out-persuade expert humans",
-    "cached_at": "2026-12-01T11:19:47.669543",
+    "cached_at": "2026-12-09T19:11:07.735220",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hackenburg2026-ud | No DOI available | Title length: 37 chars | Authors: Hackenburg, Kobi, Wagner, Caroline... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-01T11:19:47.669551"
+    "last_failure_at": "2026-12-09T19:11:07.735231"
   },
   "bfa1f148354f42bd": {
     "entry_key": "Heiss2026-qv",
@@ -4429,11 +4429,11 @@
   "f8bb1580430f5ff0": {
     "entry_key": "Nascimento2026-se",
     "entry_title": "Coordinated behavior on far-right WhatsApp groups",
-    "cached_at": "2026-12-01T11:22:26.805786",
+    "cached_at": "2026-12-09T19:11:13.701764",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Nascimento2026-se | No DOI available | Title length: 49 chars | Authors: Nascimento, Fernanda, Monteiro, Jose Maria... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-01T11:22:26.805794"
+    "last_failure_at": "2026-12-09T19:11:13.701772"
   },
   "e61267057a0797f0": {
     "entry_key": "Del-Vicario2016-uj",
@@ -9543,6 +9543,69 @@
       "is_open_access": true,
       "source": "openalex",
       "confidence_score": 0.75
+    }
+  },
+  "dfeec31654158d87": {
+    "entry_key": "Kokavka2026-eh",
+    "entry_title": "Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter",
+    "cached_at": "2026-12-09T19:11:01.973582",
+    "metadata": {
+      "abstract": "The long-term, long-tail characteristics of voters who interact with foreign influence accounts on social media are relatively understudied. We leveraged a panel of 664,744 registered U.S. voters on Twitter (now X) and their activity over four years (2017–2021) to study how they interacted with Twitter-identified covert state-sponsored information operation (InfoOps) accounts. We found that 3.8% of U.S. voters directly followed a foreign influence account, but far fewer received their content during the 2020 election weeks, likely due to platform interventions. Those following InfoOps were older, unverified users who followed many accounts and received more political content from their network.",
+      "keywords": [],
+      "doi": "10.37016/mr-2020-217",
+      "doi_url": "https://doi.org/10.37016/mr-2020-217",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-08",
+      "citation_count": 0,
+      "reference_count": 30,
+      "venue": "Harvard Kennedy School Misinformation Review",
+      "authors": [
+        "May Noa Kokavka",
+        "Nir Grinberg"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.85
+    }
+  },
+  "7063d301570ced8a": {
+    "entry_key": "Colombo2026-hw",
+    "entry_title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
+    "cached_at": "2026-12-09T19:11:16.750678",
+    "metadata": null,
+    "failed": true,
+    "failure_reason": "Could not enrich entry: Colombo2026-hw | No DOI available | Title length: 128 chars | Authors: Colombo, Arianna, Bordignon, Margherita... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
+    "last_failure_at": "2026-12-09T19:11:16.750685"
+  },
+  "ab771f349e18d080": {
+    "entry_key": "Heft2026-xm",
+    "entry_title": "Conspiracy convergence? Tracing characteristics and dynamics of conspiracy-related reporting in US far-right hyperpartisan and legacy media",
+    "cached_at": "2026-12-09T19:11:19.033341",
+    "metadata": {
+      "abstract": "This article examines the characteristics and dynamics of conspiracy-related reporting in U.S. far-right hyperpartisan online and legacy media. Drawing on perspectives of a networked news ecology and media convergence, we analyze content related to the so-called “Great Replacement” and “New World Order” conspiracy theories from hyperpartisan (Breitbart, InfoWars, The Blaze, The Daily Caller, and Gateway Pundit) and legacy media ( The New York Times , The Wall Street Journal , the Washington Post , and USA Today ) between 2011 and 2021. By combining large-scale computational topic modeling and large language model classifiers with statistical analysis of temporal trends, we comparatively examine differences and convergences in when these conspiracy theories become salient, the topic contexts under which convergence occurs, and in how the two media types present this content. Our results show that (1) conspiracy-related reporting thrives in far-right hyperpartisan online media but has also increased in legacy media, (2) specific topic contexts and strategic moments drive attention convergence between far-right and legacy media, and (3) the journalistic function of legacy media remains largely intact, with hyperpartisan media fueling conspiracy narration while legacy media maintain their neutral lens. Overall, our findings provide detailed insights into the contextual conditions under which conspiracy-related content spreads to broader audiences. The findings also underscore the role of different media logics in normalizing this content.",
+      "keywords": [],
+      "doi": "10.1177/19401612261505959",
+      "doi_url": "https://doi.org/10.1177/19401612261505959",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-03",
+      "citation_count": 0,
+      "reference_count": 65,
+      "venue": "The International Journal of Press/Politics",
+      "authors": [
+        "Annett Heft",
+        "Juni Schindler",
+        "Kilian Buehling",
+        "Curd Knüpfer"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
     }
   }
 }
