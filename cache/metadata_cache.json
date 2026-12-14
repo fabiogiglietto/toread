@@ -221,333 +221,6 @@
     "failure_reason": "Could not enrich entry: King2026-av | No DOI available | Title length: 89 chars | Authors: King, Gary, Worthington, Steven | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
     "last_failure_at": "2026-12-08T09:11:29.738603"
   },
-  "6f56bea8a24eed0b": {
-    "entry_key": "Kotz2026-lk",
-    "entry_title": "Conversational AI shifts beliefs and policy support among skeptics across contested societal issues",
-    "cached_at": "2026-11-12T22:33:54.199990",
-    "metadata": {
-      "abstract": "Public beliefs and policy attitudes on contested societal issues frequently diverge from empirical evidence and scientific consensus. In a preregistered experiment with 6,558 American participants, we tested the generalizability of evidence-based AI dialogue as a tool to shift beliefs and policy support across three structurally distinct societal issues (climate change, vaccination, and economic inequality), and examined for whom effects are strongest. Participants engaged in interactive dialogues with GPT-5 targeting beliefs, policies, or both. Compared to a neutral control conversation, AI dialogues shifted beliefs across all three domains, suggesting generalizable persuasive potential, and increased support for politically contested policies, especially carbon and estate taxes. Estimated effects were strongest among initially skeptical participants, who are typically hardest to reach, and those with higher trust in science. Text analyses revealed that GPT-5 adapted its approach to skeptical participants. Brief AI dialogues may thus function as a scalable, generalizable tool for evidence-based public communication.",
-      "keywords": [],
-      "doi": "10.31234/osf.io/7szrn_v1",
-      "doi_url": "https://doi.org/10.31234/osf.io/7szrn_v1",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": null,
-      "citation_count": 0,
-      "reference_count": 0,
-      "venue": null,
-      "authors": [
-        "Johannes Kotz",
-        "Kevin E. Tiede",
-        "Jelena Meyer",
-        "Maj-Britt Sterba",
-        "Christian Breunig",
-        "Wolfgang Gaissmaier"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.8214285714285714
-    }
-  },
-  "41d44e37653aec97": {
-    "entry_key": "Schemer2026-mh",
-    "entry_title": "Does the method affect the outcome? How measures of partisan slant of media outlets and affective polarization drive results about polarization in the United States",
-    "cached_at": "2026-11-12T22:33:57.219906",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.1080/10584609.2026.2699105",
-      "doi_url": "https://doi.org/10.1080/10584609.2026.2699105",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-07-05",
-      "citation_count": 0,
-      "reference_count": 59,
-      "venue": "Political Communication",
-      "authors": [
-        "Christian Schemer",
-        "Klara Langmann",
-        "Ariel Hasell",
-        "Brian Weeks"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.8333333333333333
-    }
-  },
-  "63bf89009a078bb1": {
-    "entry_key": "Falkenberg2026-ka",
-    "entry_title": "Toward an integrated and globally equitable understanding of political polarization",
-    "cached_at": "2026-11-12T22:34:03.002942",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.1038/s41467-026-76110-5",
-      "doi_url": "https://doi.org/10.1038/s41467-026-76110-5",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-09-02",
-      "citation_count": 1,
-      "reference_count": 226,
-      "venue": "Nature Communications",
-      "authors": [
-        "Max Falkenberg",
-        "Matteo Cinelli",
-        "Alessandro Galeazzi",
-        "Christopher A. Bail",
-        "Rosa M. Benito",
-        "Axel Bruns",
-        "Anatoliy Gruzd",
-        "David Lazer",
-        "Jae Kook Lee",
-        "Jennifer McCoy",
-        "Kikuko Nagayoshi",
-        "David G. Rand",
-        "Antonio Scala",
-        "Alexandra A. Siegel",
-        "Sander van der Linden",
-        "Onur Varol",
-        "Ingmar Weber",
-        "Magdalena Wojcieszak",
-        "Fabiana Zollo",
-        "Andrea Baronchelli",
-        "Walter Quattrociocchi"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.8119999999999999
-    }
-  },
-  "b21e19e80614338f": {
-    "entry_key": "Kakavand2026-kt",
-    "entry_title": "Multi-platform research in the light of technology affordances: networks of the far right in Germany",
-    "cached_at": "2026-11-12T22:34:04.837870",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.1080/19331681.2026.2697186",
-      "doi_url": "https://doi.org/10.1080/19331681.2026.2697186",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-08-10",
-      "citation_count": 0,
-      "reference_count": 59,
-      "venue": "Journal of Information Technology &amp; Politics",
-      "authors": [
-        "Azade E. Kakavand",
-        "Nicola Righetti",
-        "Annie Waldherr"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.8374999999999999
-    }
-  },
-  "5375e61030529ae8": {
-    "entry_key": "Lukito2026-il",
-    "entry_title": "Cross-platformization: How U.S. right-leaning media curate their posts on Twitter and Truth Social",
-    "cached_at": "2026-11-12T22:34:07.899946",
-    "metadata": {
-      "abstract": "This study examines how seven right-leaning media organizations utilize cross-platformization strategies to reach audiences across multiple platforms; in this case, Twitter and Truth Social. Focusing on both content volume and story packaging, we collect right-leaning media organizations’ social media posts and content from the 2022 U.S. midterm election. Combining computational and qualitative methods, we find that outlets posted only a small share of total stories across the two platforms and were selective in their content, often posting only on Twitter or Truth Social. For content posted on both platforms, the outlets posted content that ideologically aligned with the users of that platform. More specifically, right-leaning outlets on Truth Social tailored their posts to ideologically aligned users.",
-      "keywords": [],
-      "doi": "10.1177/14614448261470889",
-      "doi_url": "https://doi.org/10.1177/14614448261470889",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-09-05",
-      "citation_count": 0,
-      "reference_count": 70,
-      "venue": "New Media &amp; Society",
-      "authors": [
-        "Josephine Lukito",
-        "Yini Zhang",
-        "Bin Chen",
-        "Stephen Prochaska",
-        "Meredith L. Pruden",
-        "Yunkang Yang",
-        "Wei Zhong",
-        "Megan A. Brown",
-        "Ross Dahlke",
-        "Jason Greenfield",
-        "Jiyoun Suk",
-        "Porismita Borah"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.811111111111111
-    }
-  },
-  "4aedbec388b7cd1c": {
-    "entry_key": "Much2026-gu",
-    "entry_title": "Did podcasts help Trump win young men? Gendered media spaces and gender gaps",
-    "cached_at": "2026-11-12T22:34:10.459467",
-    "metadata": {
-      "abstract": "In the 2024 election, the gender gap among young voters widened sharply. To examine the role of podcasts in this pattern, we combine two survey datasets with the first large-scale analysis of political content from leading U.S. podcasts, covering 36,659 episodes in 2024. We introduce and demonstrate the occurrence of gendered media spaces, digital entertainment environments where preferences for masculine or feminine content, rather than political ideology, sort audiences and expose men and women to systematically different political messages on non-political podcasts. We examine the extent to which candidate podcast appearances align with gendered interests versus ideology, and whether exposure to conservative content on podcasts is correlated with Trump vote choice among young men. Our results suggest that podcasts are one potentially relevant feature of the media environment surrounding the widening youth gender gap, though they appear to only account for a small portion of the change.",
-      "keywords": [],
-      "doi": "10.33774/apsa-2026-cdb6x",
-      "doi_url": "https://doi.org/10.33774/apsa-2026-cdb6x",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": null,
-      "citation_count": 0,
-      "reference_count": 0,
-      "venue": null,
-      "authors": [
-        "Melina Much",
-        "Kylan Rutherford",
-        "Jason Greenfield",
-        "Joshua A. Tucker",
-        "Jonathan Nagler"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.825
-    }
-  },
-  "bb92d85d4e6ff016": {
-    "entry_key": "Divon2026-wx",
-    "entry_title": "(In)Visible politics: Influencers as brokers of the state on TikTok and Douyin",
-    "cached_at": "2026-11-12T22:34:13.159814",
-    "metadata": {
-      "abstract": "Social media platforms are central to influencers’ pursuit of online visibility, yet little is known about how influencers strategically engage with the state across different political regimes to sustain that visibility. We examine how influencers on video-sharing platforms, many of whom originate in ostensibly non-political domains, navigate political crises as moments of intensified visibility, focusing on TikTok in Israel and Douyin in China. Drawing on a content analysis of 589 videos produced during Israel’s 2023 judicial reform and China’s 2020 COVID-19 crisis, we operationalize three visibility strategies: (1) state glamorization, (2) patriotic expression, and (3) out-group derogation as analytic lenses for examining how influencers broker the state within platform infrastructures. We show that influencers mobilize these strategies both proactively, by capitalizing on crisis-driven attention, and reactively, by aligning with dominant political narratives to avoid marginalization in saturated visibility environments. Across both cases, influencers operate as situational political brokers, translating state-linked discourse into platform-native vernaculars. We theorize political brokerage as a visibility practice emerging from transactional relations among influencers, platforms, and the state across democratic and authoritarian regimes, arguing that during moments of crisis, the state itself becomes a strategic visibility resource for influencers.",
-      "keywords": [],
-      "doi": "10.1177/13548565261449632",
-      "doi_url": "https://doi.org/10.1177/13548565261449632",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-07-24",
-      "citation_count": 0,
-      "reference_count": 83,
-      "venue": "Convergence: The International Journal of Research into New Media Technologies",
-      "authors": [
-        "Tom Divon",
-        "Yingdan Lu"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.86
-    }
-  },
-  "39ba5f3054061a4d": {
-    "entry_key": "Guo2026-fi",
-    "entry_title": "The politics of the “non-political”: A conceptual review",
-    "cached_at": "2026-11-12T22:34:16.285592",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.1080/10584609.2026.2745844",
-      "doi_url": "https://doi.org/10.1080/10584609.2026.2745844",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-10-08",
-      "citation_count": 1,
-      "reference_count": 92,
-      "venue": "Political Communication",
-      "authors": [
-        "Yufan Guo",
-        "Yibin Fan"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.86
-    }
-  },
-  "caa4bcab6ae6194f": {
-    "entry_key": "Larsson2026-nl",
-    "entry_title": "“I share your sentiment”—A longitudinal study of Facebook post sentiment and sharing",
-    "cached_at": "2026-11-12T22:34:19.269438",
-    "metadata": {
-      "abstract": "This study examines how Norwegian political parties used negative, positive or neutral sentiment on Facebook over a 10-year period (2016–2025) and how such sentiment affected the sharing of their posts. Drawing on a full population of posts from all major parliamentary parties, the study investigates (a) whether negative sentiment increases over time, (b) how sentiment varies with party ideology and incumbency status, and (c) how positive and negative sentiment relate to sharing overall and at the party level. Demonstrating an approach using large language models in combination with human annotation for sentiment analysis, the study finds that while positive sentiment remains dominant, negative sentiment has increased over time, especially among challenger and left-wing parties. Extremist parties on both the far-left and far-right post more negative content, but this does not consistently translate into higher sharing. Overall, negative posts tend to receive more shares, but this advantage appears to weaken over time, suggesting strategic adaptation and possible audience fatigue.",
-      "keywords": [],
-      "doi": "10.1177/20563051261501463",
-      "doi_url": "https://doi.org/10.1177/20563051261501463",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026",
-      "citation_count": 0,
-      "reference_count": 68,
-      "venue": "Social Media + Society",
-      "authors": [
-        "Anders Olof Larsson"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.95
-    }
-  },
-  "50654c90dc5000a2": {
-    "entry_key": "Hartley2006-oi",
-    "entry_title": "The public sphere on the beach",
-    "cached_at": "2026-11-13T10:39:25.780258",
-    "metadata": {
-      "abstract": "This article discusses the idea of a ‘cultural public sphere’ together with related notions of ‘the’ public sphere, ‘counterpublics’ and ‘discourse publics’. It argues that the cultural public sphere emerges from cultural sources (e.g. ethnic identity) rather than political ones and is organized through private pursuits such as music, domestic life and leisure or entertainment venues. The article investigates the formation of a cultural public sphere by using the December 2005 ‘race riots’ on Australian beaches as a case study. It argues that culture interacts with politics as ‘new’ media interact with mainstream news; and that counterpublic spheres interact with the cultural public sphere as ‘internal’ communication coexists with ‘external’. The role of mainstream media in reporting and commenting on extreme displays is in part to stage conflict so that the general public can think through cultural-political issues via the theatrics.",
-      "keywords": [],
-      "doi": "10.1177/1367549406066077",
-      "doi_url": "https://doi.org/10.1177/1367549406066077",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2006",
-      "citation_count": 55,
-      "reference_count": 61,
-      "venue": "European Journal of Cultural Studies",
-      "authors": [
-        "John Hartley",
-        "Joshua Green"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.86
-    }
-  },
-  "ed1ad830993c0506": {
-    "entry_key": "Klinger2023-qu",
-    "entry_title": "From the fringes into mainstream politics: intermediary networks and movement-party coordination of a global anti-immigration campaign in Germany",
-    "cached_at": "2026-11-13T10:39:28.716645",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.1080/1369118x.2022.2050415",
-      "doi_url": "https://doi.org/10.1080/1369118x.2022.2050415",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2023-07-04",
-      "citation_count": 40,
-      "reference_count": 54,
-      "venue": "Information, Communication &amp; Society",
-      "authors": [
-        "Ulrike Klinger",
-        "W. Lance Bennett",
-        "Curd Benjamin Knüpfer",
-        "Franziska Martini",
-        "Xixuan Zhang"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.823076923076923
-    }
-  },
   "161e106bac6645bb": {
     "entry_key": "van-Eck2026-xg",
     "entry_title": "What to do about polarization? Evaluating the evidence base of recommendations for depolarization",
@@ -6119,11 +5792,28 @@
   "3f55cfea60dd3093": {
     "entry_key": "Crichton2026-kn",
     "entry_title": "Re-generating hate",
-    "cached_at": "2026-12-04T07:32:08.690763",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Crichton2026-kn | No DOI available | Title length: 18 chars | Authors: Crichton, Fraser, Torres, Guillen | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-04T07:32:08.690771"
+    "cached_at": "2026-12-14T21:47:58.770347",
+    "metadata": {
+      "abstract": "This short piece examines how generative AI is becoming embedded in far-right propaganda ecosystems, drawing on examples from the 2023 Dublin riots and the 2024 Southport unrest. Using a media experiment, it traces a re-generative pipeline in which extremist images collected from Telegram and X are first converted into text prompts and then re-created through commercial image models. The results suggest that AI systems do not simply neutralize hateful content: they often sanitize its most explicit markers while preserving, displacing or rearticulating underlying ideological bias. The article argues that this affinity between far-right visual culture and generative AI is not accidental, but rooted in the biases and aesthetic logics built into contemporary commercial models.",
+      "keywords": [],
+      "doi": "10.1177/29768624261449726",
+      "doi_url": "https://doi.org/10.1177/29768624261449726",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026",
+      "citation_count": 1,
+      "reference_count": 12,
+      "venue": "Platforms &amp; Society",
+      "authors": [
+        "Fraser Crichton",
+        "Guillen Torres"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.86
+    }
   },
   "22ec746534c399f6": {
     "entry_key": "Anicker2024-vp",
@@ -6210,11 +5900,34 @@
   "09f22309ff6d8e37": {
     "entry_key": "Pierri2026-ib",
     "entry_title": "Research opportunities and challenges of the EU’s Digital Services Act",
-    "cached_at": "2026-12-04T07:32:21.409731",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Pierri2026-ib | No DOI available | Title length: 70 chars | Authors: Pierri, Francesco, Araujo, Theo... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-04T07:32:21.409740"
+    "cached_at": "2026-12-14T21:48:10.728862",
+    "metadata": {
+      "abstract": "Proposing practical measures to ensure the Digital Services Act fulfills its transparency and accountability goals.",
+      "keywords": [],
+      "doi": "10.1145/3779412",
+      "doi_url": "https://doi.org/10.1145/3779412",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-09-01",
+      "citation_count": 1,
+      "reference_count": 10,
+      "venue": "Communications of the ACM",
+      "authors": [
+        "Francesco Pierri",
+        "Theo Araujo",
+        "Sanne Kruikemeier",
+        "Philipp Lorenz-Spreen",
+        "Mariek M.P. Vanden Abeele",
+        "Laura Vandenbosch",
+        "Joana Gonçalves-Sa",
+        "Przemyslaw Grabowicz"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8285714285714285
+    }
   },
   "f79f2c455999e01c": {
     "entry_key": "Suk2026-ai",
@@ -9606,6 +9319,412 @@
       "is_open_access": null,
       "source": "crossref",
       "confidence_score": 0.8333333333333333
+    }
+  },
+  "6f56bea8a24eed0b": {
+    "entry_key": "Kotz2026-lk",
+    "entry_title": "Conversational AI shifts beliefs and policy support among skeptics across contested societal issues",
+    "cached_at": "2026-12-14T21:48:01.710970",
+    "metadata": {
+      "abstract": "Public beliefs and policy attitudes on contested societal issues frequently diverge from empirical evidence and scientific consensus. In a preregistered experiment with 6,558 American participants, we tested the generalizability of evidence-based AI dialogue as a tool to shift beliefs and policy support across three structurally distinct societal issues (climate change, vaccination, and economic inequality), and examined for whom effects are strongest. Participants engaged in interactive dialogues with GPT-5 targeting beliefs, policies, or both. Compared to a neutral control conversation, AI dialogues shifted beliefs across all three domains, suggesting generalizable persuasive potential, and increased support for politically contested policies, especially carbon and estate taxes. Estimated effects were strongest among initially skeptical participants, who are typically hardest to reach, and those with higher trust in science. Text analyses revealed that GPT-5 adapted its approach to skeptical participants. Brief AI dialogues may thus function as a scalable, generalizable tool for evidence-based public communication.",
+      "keywords": [],
+      "doi": "10.31234/osf.io/7szrn_v1",
+      "doi_url": "https://doi.org/10.31234/osf.io/7szrn_v1",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "venue": null,
+      "authors": [
+        "Johannes Kotz",
+        "Kevin E. Tiede",
+        "Jelena Meyer",
+        "Maj-Britt Sterba",
+        "Christian Breunig",
+        "Wolfgang Gaissmaier"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8214285714285714
+    }
+  },
+  "41d44e37653aec97": {
+    "entry_key": "Schemer2026-mh",
+    "entry_title": "Does the method affect the outcome? How measures of partisan slant of media outlets and affective polarization drive results about polarization in the United States",
+    "cached_at": "2026-12-14T21:48:04.698827",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1080/10584609.2026.2699105",
+      "doi_url": "https://doi.org/10.1080/10584609.2026.2699105",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-07-05",
+      "citation_count": 0,
+      "reference_count": 59,
+      "venue": "Political Communication",
+      "authors": [
+        "Christian Schemer",
+        "Klara Langmann",
+        "Ariel Hasell",
+        "Brian Weeks"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
+    }
+  },
+  "b21e19e80614338f": {
+    "entry_key": "Kakavand2026-kt",
+    "entry_title": "Multi-platform research in the light of technology affordances: networks of the far right in Germany",
+    "cached_at": "2026-12-14T21:48:07.738342",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1080/19331681.2026.2697186",
+      "doi_url": "https://doi.org/10.1080/19331681.2026.2697186",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-08-10",
+      "citation_count": 0,
+      "reference_count": 59,
+      "venue": "Journal of Information Technology &amp; Politics",
+      "authors": [
+        "Azade E. Kakavand",
+        "Nicola Righetti",
+        "Annie Waldherr"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8374999999999999
+    }
+  },
+  "5375e61030529ae8": {
+    "entry_key": "Lukito2026-il",
+    "entry_title": "Cross-platformization: How U.S. right-leaning media curate their posts on Twitter and Truth Social",
+    "cached_at": "2026-12-14T21:48:13.768894",
+    "metadata": {
+      "abstract": "This study examines how seven right-leaning media organizations utilize cross-platformization strategies to reach audiences across multiple platforms; in this case, Twitter and Truth Social. Focusing on both content volume and story packaging, we collect right-leaning media organizations’ social media posts and content from the 2022 U.S. midterm election. Combining computational and qualitative methods, we find that outlets posted only a small share of total stories across the two platforms and were selective in their content, often posting only on Twitter or Truth Social. For content posted on both platforms, the outlets posted content that ideologically aligned with the users of that platform. More specifically, right-leaning outlets on Truth Social tailored their posts to ideologically aligned users.",
+      "keywords": [],
+      "doi": "10.1177/14614448261470889",
+      "doi_url": "https://doi.org/10.1177/14614448261470889",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-09-05",
+      "citation_count": 1,
+      "reference_count": 70,
+      "venue": "New Media &amp; Society",
+      "authors": [
+        "Josephine Lukito",
+        "Yini Zhang",
+        "Bin Chen",
+        "Stephen Prochaska",
+        "Meredith L. Pruden",
+        "Yunkang Yang",
+        "Wei Zhong",
+        "Megan A. Brown",
+        "Ross Dahlke",
+        "Jason Greenfield",
+        "Jiyoun Suk",
+        "Porismita Borah"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.811111111111111
+    }
+  },
+  "4aedbec388b7cd1c": {
+    "entry_key": "Much2026-gu",
+    "entry_title": "Did podcasts help Trump win young men? Gendered media spaces and gender gaps",
+    "cached_at": "2026-12-14T21:48:16.815955",
+    "metadata": {
+      "abstract": "In the 2024 election, the gender gap among young voters widened sharply. To examine the role of podcasts in this pattern, we combine two survey datasets with the first large-scale analysis of political content from leading U.S. podcasts, covering 36,659 episodes in 2024. We introduce and demonstrate the occurrence of gendered media spaces, digital entertainment environments where preferences for masculine or feminine content, rather than political ideology, sort audiences and expose men and women to systematically different political messages on non-political podcasts. We examine the extent to which candidate podcast appearances align with gendered interests versus ideology, and whether exposure to conservative content on podcasts is correlated with Trump vote choice among young men. Our results suggest that podcasts are one potentially relevant feature of the media environment surrounding the widening youth gender gap, though they appear to only account for a small portion of the change.",
+      "keywords": [],
+      "doi": "10.33774/apsa-2026-cdb6x",
+      "doi_url": "https://doi.org/10.33774/apsa-2026-cdb6x",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "venue": null,
+      "authors": [
+        "Melina Much",
+        "Kylan Rutherford",
+        "Jason Greenfield",
+        "Joshua A. Tucker",
+        "Jonathan Nagler"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.825
+    }
+  },
+  "bb92d85d4e6ff016": {
+    "entry_key": "Divon2026-wx",
+    "entry_title": "(In)Visible politics: Influencers as brokers of the state on TikTok and Douyin",
+    "cached_at": "2026-12-14T21:48:19.905723",
+    "metadata": {
+      "abstract": "Social media platforms are central to influencers’ pursuit of online visibility, yet little is known about how influencers strategically engage with the state across different political regimes to sustain that visibility. We examine how influencers on video-sharing platforms, many of whom originate in ostensibly non-political domains, navigate political crises as moments of intensified visibility, focusing on TikTok in Israel and Douyin in China. Drawing on a content analysis of 589 videos produced during Israel’s 2023 judicial reform and China’s 2020 COVID-19 crisis, we operationalize three visibility strategies: (1) state glamorization, (2) patriotic expression, and (3) out-group derogation as analytic lenses for examining how influencers broker the state within platform infrastructures. We show that influencers mobilize these strategies both proactively, by capitalizing on crisis-driven attention, and reactively, by aligning with dominant political narratives to avoid marginalization in saturated visibility environments. Across both cases, influencers operate as situational political brokers, translating state-linked discourse into platform-native vernaculars. We theorize political brokerage as a visibility practice emerging from transactional relations among influencers, platforms, and the state across democratic and authoritarian regimes, arguing that during moments of crisis, the state itself becomes a strategic visibility resource for influencers.",
+      "keywords": [],
+      "doi": "10.1177/13548565261449632",
+      "doi_url": "https://doi.org/10.1177/13548565261449632",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-07-24",
+      "citation_count": 1,
+      "reference_count": 83,
+      "venue": "Convergence: The International Journal of Research into New Media Technologies",
+      "authors": [
+        "Tom Divon",
+        "Yingdan Lu"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.86
+    }
+  },
+  "39ba5f3054061a4d": {
+    "entry_key": "Guo2026-fi",
+    "entry_title": "The politics of the “non-political”: A conceptual review",
+    "cached_at": "2026-12-14T21:48:22.997055",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1080/10584609.2026.2745844",
+      "doi_url": "https://doi.org/10.1080/10584609.2026.2745844",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-10-08",
+      "citation_count": 1,
+      "reference_count": 92,
+      "venue": "Political Communication",
+      "authors": [
+        "Yufan Guo",
+        "Yibin Fan"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.86
+    }
+  },
+  "caa4bcab6ae6194f": {
+    "entry_key": "Larsson2026-nl",
+    "entry_title": "“I share your sentiment”—A longitudinal study of Facebook post sentiment and sharing",
+    "cached_at": "2026-12-14T21:48:26.041626",
+    "metadata": {
+      "abstract": "This study examines how Norwegian political parties used negative, positive or neutral sentiment on Facebook over a 10-year period (2016–2025) and how such sentiment affected the sharing of their posts. Drawing on a full population of posts from all major parliamentary parties, the study investigates (a) whether negative sentiment increases over time, (b) how sentiment varies with party ideology and incumbency status, and (c) how positive and negative sentiment relate to sharing overall and at the party level. Demonstrating an approach using large language models in combination with human annotation for sentiment analysis, the study finds that while positive sentiment remains dominant, negative sentiment has increased over time, especially among challenger and left-wing parties. Extremist parties on both the far-left and far-right post more negative content, but this does not consistently translate into higher sharing. Overall, negative posts tend to receive more shares, but this advantage appears to weaken over time, suggesting strategic adaptation and possible audience fatigue.",
+      "keywords": [],
+      "doi": "10.1177/20563051261501463",
+      "doi_url": "https://doi.org/10.1177/20563051261501463",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026",
+      "citation_count": 0,
+      "reference_count": 68,
+      "venue": "Social Media + Society",
+      "authors": [
+        "Anders Olof Larsson"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.95
+    }
+  },
+  "63bf89009a078bb1": {
+    "entry_key": "Falkenberg2026-ka",
+    "entry_title": "Toward an integrated and globally equitable understanding of political polarization",
+    "cached_at": "2026-12-14T21:48:29.094787",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1038/s41467-026-76110-5",
+      "doi_url": "https://doi.org/10.1038/s41467-026-76110-5",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-09-02",
+      "citation_count": 2,
+      "reference_count": 226,
+      "venue": "Nature Communications",
+      "authors": [
+        "Max Falkenberg",
+        "Matteo Cinelli",
+        "Alessandro Galeazzi",
+        "Christopher A. Bail",
+        "Rosa M. Benito",
+        "Axel Bruns",
+        "Anatoliy Gruzd",
+        "David Lazer",
+        "Jae Kook Lee",
+        "Jennifer McCoy",
+        "Kikuko Nagayoshi",
+        "David G. Rand",
+        "Antonio Scala",
+        "Alexandra A. Siegel",
+        "Sander van der Linden",
+        "Onur Varol",
+        "Ingmar Weber",
+        "Magdalena Wojcieszak",
+        "Fabiana Zollo",
+        "Andrea Baronchelli",
+        "Walter Quattrociocchi"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8119999999999999
+    }
+  },
+  "30289feffa1fb7d5": {
+    "entry_key": "Kunst2026-ka",
+    "entry_title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+    "cached_at": "2026-12-14T21:48:29.481548",
+    "metadata": {
+      "abstract": "Coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms ('AI swarms') are now feasible, yet their effect on democracy is uncertain. Here, we report a Delphi study in which 63 experts across eight fields proposed threats, countermeasures, and opportunities; 47 rated the 105 statements and 44 re-rated those without consensus. Experts rated 29 of 41 threats as likely within two years, with likelihood unrelated to severity: false political narratives were rated most likely, and swayed elections most severe but least likely. None of the 39 countermeasures was rated both effective and feasible. Those rated most effective, such as platform liability and proof of personhood, were rated low in feasibility, for political more than technical reasons. Experts expect AI swarms to erode the information environment rather than decide elections, and closing the gap between effective and feasible countermeasures is primarily a governance problem.",
+      "keywords": [],
+      "doi": null,
+      "doi_url": null,
+      "url": null,
+      "arxiv_url": "http://arxiv.org/abs/2612.12012v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12012v1",
+      "publication_date": "2026-12-07",
+      "citation_count": null,
+      "reference_count": null,
+      "venue": null,
+      "authors": [
+        "Jonas R. Kunst",
+        "Daniel T. Schroeder",
+        "Mohammed K. A. Abdulzahra",
+        "David Agranovich",
+        "Dolores Albarracin",
+        "Sacha Altay",
+        "Lisa P. Argyle",
+        "Andrea Baronchelli",
+        "Joshua Becker",
+        "Battista Biggio",
+        "Sarah Birch",
+        "William J. Brady",
+        "Nadia M. Brashier",
+        "Kathleen M. Carley",
+        "Stefano Cresci",
+        "Renee DiResta",
+        "Ullrich K. H. Ecker",
+        "James Evans",
+        "Lisa K. Fazio",
+        "Faisal Feroz",
+        "Emilio Ferrara",
+        "David Garcia",
+        "Sandra González-Bailón",
+        "Philipp Hacker",
+        "Manoel Horta Ribeiro",
+        "Stephan Lewandowsky",
+        "Siwei Lyu",
+        "Ferran Martinez i Coma",
+        "Filippo Menczer",
+        "Brent Mittelstadt",
+        "Mohsen Mosleh",
+        "Septiaji Eko Nugroho",
+        "Chinasa T. Okolo",
+        "Lukasz Olejnik",
+        "Jürgen Pfeffer",
+        "Clara Pretus",
+        "Walter Quattrociocchi",
+        "Steve Rathje",
+        "Jon Roozenbeek",
+        "'Gbenga Sesan",
+        "Peter Stone",
+        "Benjamin Strick",
+        "Heidi Tworek",
+        "Risto Uuk",
+        "Jay J. Van Bavel",
+        "Onur Varol",
+        "Luisa Verdoliva",
+        "Claire Wardle",
+        "Rory White",
+        "Jillian C. York",
+        "Savvas Zannettou",
+        "Anton Gollwitzer"
+      ],
+      "subjects": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "is_open_access": true,
+      "source": "arxiv",
+      "confidence_score": 0.7050420168067226
+    }
+  },
+  "50654c90dc5000a2": {
+    "entry_key": "Hartley2006-oi",
+    "entry_title": "The public sphere on the beach",
+    "cached_at": "2026-12-14T21:48:32.116697",
+    "metadata": {
+      "abstract": "This article discusses the idea of a ‘cultural public sphere’ together with related notions of ‘the’ public sphere, ‘counterpublics’ and ‘discourse publics’. It argues that the cultural public sphere emerges from cultural sources (e.g. ethnic identity) rather than political ones and is organized through private pursuits such as music, domestic life and leisure or entertainment venues. The article investigates the formation of a cultural public sphere by using the December 2005 ‘race riots’ on Australian beaches as a case study. It argues that culture interacts with politics as ‘new’ media interact with mainstream news; and that counterpublic spheres interact with the cultural public sphere as ‘internal’ communication coexists with ‘external’. The role of mainstream media in reporting and commenting on extreme displays is in part to stage conflict so that the general public can think through cultural-political issues via the theatrics.",
+      "keywords": [],
+      "doi": "10.1177/1367549406066077",
+      "doi_url": "https://doi.org/10.1177/1367549406066077",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2006",
+      "citation_count": 56,
+      "reference_count": 61,
+      "venue": "European Journal of Cultural Studies",
+      "authors": [
+        "John Hartley",
+        "Joshua Green"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.86
+    }
+  },
+  "ed1ad830993c0506": {
+    "entry_key": "Klinger2023-qu",
+    "entry_title": "From the fringes into mainstream politics: intermediary networks and movement-party coordination of a global anti-immigration campaign in Germany",
+    "cached_at": "2026-12-14T21:48:35.153189",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1080/1369118x.2022.2050415",
+      "doi_url": "https://doi.org/10.1080/1369118x.2022.2050415",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2023-07-04",
+      "citation_count": 43,
+      "reference_count": 54,
+      "venue": "Information, Communication &amp; Society",
+      "authors": [
+        "Ulrike Klinger",
+        "W. Lance Bennett",
+        "Curd Benjamin Knüpfer",
+        "Franziska Martini",
+        "Xixuan Zhang"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.823076923076923
     }
   }
 }
