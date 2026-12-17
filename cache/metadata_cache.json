@@ -2,83 +2,83 @@
   "c5a7d0326e1f61c6": {
     "entry_key": "Kristensen2025-ni",
     "entry_title": "Platform polarization. Do alternative platforms drive discursive polarization?",
-    "cached_at": "2026-12-08T09:10:49.685935",
+    "cached_at": "2026-12-17T06:23:24.603277",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Kristensen2025-ni | No DOI available | Title length: 78 chars | Authors: Kristensen, Jakob Bæk, Kristensen, Jakob Bæk | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:10:49.685945"
+    "last_failure_at": "2026-12-17T06:23:24.603284"
   },
   "65d46046ae1c898f": {
     "entry_key": "Gaw2025-ru",
     "entry_title": "Influence operations as brokerage: Political-economic infrastructures of manipulation in the 2022 Philippine elections",
-    "cached_at": "2026-12-08T09:11:44.489582",
+    "cached_at": "2026-12-17T06:23:27.467002",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Gaw2025-ru | No DOI available | Title length: 118 chars | Authors: Gaw, Fatima, Agonos, Mariam Jayne... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:11:44.489591"
+    "last_failure_at": "2026-12-17T06:23:27.467010"
   },
   "b41f425da41887a0": {
     "entry_key": "Marwick2025-vx",
     "entry_title": "True costs of misinformation| mountains of evidence: Processual “redpilling” as a Socio-technical effect of disinformation",
-    "cached_at": "2026-12-08T09:11:21.167123",
+    "cached_at": "2026-12-17T06:23:42.870801",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Marwick2025-vx | No DOI available | Title length: 122 chars | Authors: Marwick, Alice E, Furl, Katherine | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:11:21.167131"
+    "last_failure_at": "2026-12-17T06:23:42.870812"
   },
   "657c6670d7b624b8": {
     "entry_key": "noauthor_undated-fm",
     "entry_title": "Volume 7 issue 2 article 4",
-    "cached_at": "2026-12-08T09:12:20.511459",
+    "cached_at": "2026-12-17T06:23:21.058313",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: noauthor_undated-fm | No DOI available | Title length: 26 chars | No authors available | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:12:20.511468"
+    "last_failure_at": "2026-12-17T06:23:21.058322"
   },
   "9195fcc80574052b": {
     "entry_key": "Vincent_undated-re",
     "entry_title": "What our second measurement says about misinformation on major platforms in Europe",
-    "cached_at": "2026-12-08T09:12:02.174616",
+    "cached_at": "2026-12-17T06:22:43.053797",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Vincent_undated-re | No DOI available | Title length: 82 chars | Authors: Vincent, Emmanuel, Crisan, Daiana | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:12:02.174623"
+    "last_failure_at": "2026-12-17T06:22:43.053805"
   },
   "fac502d9bb5bbba8": {
     "entry_key": "UnknownUnknown-db",
     "entry_title": "What 81,000 people told us about the economics of AI",
-    "cached_at": "2026-12-08T09:12:08.634265",
+    "cached_at": "2026-12-17T06:22:53.751972",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: UnknownUnknown-db | No DOI available | Title length: 52 chars | No authors available | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:12:08.634272"
+    "last_failure_at": "2026-12-17T06:22:53.751981"
   },
   "fc9373f3342e79d3": {
     "entry_key": "Gottfried2026-ww",
     "entry_title": "Americans and AI 2026: Chatbots, Smart Devices and Views on Impact",
-    "cached_at": "2026-12-08T09:11:51.883469",
+    "cached_at": "2026-12-17T06:23:00.391714",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Gottfried2026-ww | No DOI available | Title length: 66 chars | Authors: Gottfried, Jeffrey, Bishop, William... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:11:51.883479"
+    "last_failure_at": "2026-12-17T06:23:00.391723"
   },
   "06e15083ae69cfa5": {
     "entry_key": "Hinck2026-yj",
     "entry_title": "Where's the Evidence that Respondents Understand Your Survey Questions?",
-    "cached_at": "2026-12-08T09:12:05.430316",
+    "cached_at": "2026-12-17T06:23:03.688399",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hinck2026-yj | No DOI available | Title length: 71 chars | Authors: Hinck, Musashi, King, Gary... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:12:05.430326"
+    "last_failure_at": "2026-12-17T06:23:03.688406"
   },
   "667a9bec772d1fb6": {
     "entry_key": "Elfes2026-jb",
     "entry_title": "On narrative: The rhetorical mechanisms of online polarisation",
-    "cached_at": "2026-12-08T08:54:18.040195",
+    "cached_at": "2026-12-17T06:23:52.558188",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Elfes2026-jb | No DOI available | Title length: 62 chars | Authors: Elfes, Jan, Bastos, Marco... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T08:54:18.040203"
+    "last_failure_at": "2026-12-17T06:23:52.558196"
   },
   "cd312f9baf9a8a9b": {
     "entry_key": "Lewandowsky2012-vn",
@@ -215,11 +215,11 @@
   "3cddee86d2b1320d": {
     "entry_key": "King2026-av",
     "entry_title": "AI article reviews dominate human peer reviews at their best: Evidence and policy choices",
-    "cached_at": "2026-12-08T09:11:29.738594",
+    "cached_at": "2026-12-17T06:23:08.879035",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: King2026-av | No DOI available | Title length: 89 chars | Authors: King, Gary, Worthington, Steven | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:11:29.738603"
+    "last_failure_at": "2026-12-17T06:23:08.879044"
   },
   "161e106bac6645bb": {
     "entry_key": "van-Eck2026-xg",
@@ -2082,11 +2082,11 @@
   "27b58beffba2e773": {
     "entry_key": "Simon2012-pe",
     "entry_title": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
-    "cached_at": "2026-12-09T19:11:10.598029",
+    "cached_at": "2026-12-17T06:23:11.934276",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Simon2012-pe | No DOI available | Title length: 87 chars | Authors: Simon, Felix, Nielsen, Rasmus Kleis... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T19:11:10.598039"
+    "last_failure_at": "2026-12-17T06:23:11.934284"
   },
   "320f29b1876c1657": {
     "entry_key": "Fenis2027-sv",
@@ -2768,11 +2768,11 @@
   "db0f972c7ed5152b": {
     "entry_key": "Hackenburg2026-ud",
     "entry_title": "AI systems out-persuade expert humans",
-    "cached_at": "2026-12-09T19:11:07.735220",
+    "cached_at": "2026-12-17T06:22:50.637553",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hackenburg2026-ud | No DOI available | Title length: 37 chars | Authors: Hackenburg, Kobi, Wagner, Caroline... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T19:11:07.735231"
+    "last_failure_at": "2026-12-17T06:22:50.637561"
   },
   "bfa1f148354f42bd": {
     "entry_key": "Heiss2026-qv",
@@ -4102,11 +4102,11 @@
   "f8bb1580430f5ff0": {
     "entry_key": "Nascimento2026-se",
     "entry_title": "Coordinated behavior on far-right WhatsApp groups",
-    "cached_at": "2026-12-09T19:11:13.701764",
+    "cached_at": "2026-12-17T06:23:14.963475",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Nascimento2026-se | No DOI available | Title length: 49 chars | Authors: Nascimento, Fernanda, Monteiro, Jose Maria... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T19:11:13.701772"
+    "last_failure_at": "2026-12-17T06:23:14.963483"
   },
   "e61267057a0797f0": {
     "entry_key": "Del-Vicario2016-uj",
@@ -7397,11 +7397,29 @@
   "ac6dbeb2e4c7f01e": {
     "entry_key": "Renault2025-uh",
     "entry_title": "Republicans are flagged more often than Democrats for sharing misinformation on X’s Community Notes",
-    "cached_at": "2026-12-08T08:56:06.236926",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Renault2025-uh | No DOI available | Title length: 99 chars | Authors: Renault, Thomas, Mosleh, Mohsen... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T08:56:06.236934"
+    "cached_at": "2026-12-17T06:23:29.547715",
+    "metadata": {
+      "abstract": "We use crowd-sourced assessments from X’s Community Notes program to examine whether there are partisan differences in the sharing of misleading information. Unlike previous studies, misleadingness here is determined by agreement across a diverse community of platform users, rather than by fact-checkers. We find that 2.3 times more posts by Republicans are flagged as misleading compared to posts by Democrats. These results are not base rate artifacts, as we find no meaningful overrepresentation of Republicans among X users. Our findings provide strong evidence of a partisan asymmetry in misinformation sharing which cannot be attributed to political bias on the part of raters, and indicate that Republicans will be sanctioned more than Democrats even if platforms transition from professional fact-checking to Community Notes.",
+      "keywords": [],
+      "doi": "10.1073/pnas.2502053122",
+      "doi_url": "https://doi.org/10.1073/pnas.2502053122",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025-06-24",
+      "citation_count": 18,
+      "reference_count": 12,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "authors": [
+        "Thomas Renault",
+        "Mohsen Mosleh",
+        "David G. Rand"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
+    }
   },
   "14e5fc755a52bae7": {
     "entry_key": "Kim2026-wg",
@@ -7917,11 +7935,29 @@
   "bea4f82e6eb49be2": {
     "entry_key": "Bakshy2015-rn",
     "entry_title": "Political science. Exposure to ideologically diverse news and opinion on Facebook",
-    "cached_at": "2026-12-08T08:57:28.150366",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Bakshy2015-rn | No DOI available | Title length: 81 chars | Authors: Bakshy, Eytan, Messing, Solomon... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T08:57:28.150376"
+    "cached_at": "2026-12-17T06:23:38.613199",
+    "metadata": {
+      "abstract": "Not getting all sides of the news? People are increasingly turning away from mass media to social media as a way of learning news and civic information. Bakshy et al. examined the news that millions of Facebook users' peers shared, what information these users were presented with, and what they ultimately consumed (see the Perspective by Lazer). Friends shared substantially less cross-cutting news from sources aligned with an opposing ideology. People encountered roughly 15% less cross-cutting content in news feeds due to algorithmic ranking and clicked through to 70% less of this cross-cutting content. Within the domain of political news encountered in social media, selective exposure appears to drive attention. Science , this issue p. 1130 ; see also p. 1090",
+      "keywords": [],
+      "doi": "10.1126/science.aaa1160",
+      "doi_url": "https://doi.org/10.1126/science.aaa1160",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2015-06-05",
+      "citation_count": 2448,
+      "reference_count": 35,
+      "venue": "Science",
+      "authors": [
+        "Eytan Bakshy",
+        "Solomon Messing",
+        "Lada A. Adamic"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8024999999999999
+    }
   },
   "46e5d62c4b8296bc": {
     "entry_key": "Allen2025-ot",
@@ -8561,11 +8597,11 @@
   "2ad7ae2c6add1e20": {
     "entry_key": "Nenno2025-xa",
     "entry_title": "All the (fake) news that’s fit to share? News values in perceived misinformation across twenty-four countries",
-    "cached_at": "2026-12-08T08:59:57.422256",
+    "cached_at": "2026-12-17T06:23:37.101682",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Nenno2025-xa | No DOI available | Title length: 109 chars | Authors: Nenno, Sami, Puschmann, Cornelius | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T08:59:57.422265"
+    "last_failure_at": "2026-12-17T06:23:37.101690"
   },
   "cf9635c7610976de": {
     "entry_key": "Humprecht2025-ml",
@@ -8716,11 +8752,30 @@
   "90d92f7fde1376c3": {
     "entry_key": "Marwick2025-ov",
     "entry_title": "Shapeshifters and starseeds: Populist knowledge production, generous epistemology, and disinformation on U.s. conspiracy TikTok",
-    "cached_at": "2026-12-08T09:00:29.640174",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Marwick2025-ov | No DOI available | Title length: 127 chars | Authors: Marwick, Alice, Pippert, Courtlyn... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T09:00:29.640182"
+    "cached_at": "2026-12-17T06:23:32.357644",
+    "metadata": {
+      "abstract": "This article investigates the intersection of identity, power, and knowledge production on U.S. ConspiracyTok, a genre of TikTok videos promoting conspiracy theories ranging from harmless speculation to harmful disinformation. Drawing on qualitative content analysis of 202 highly viewed videos, we examine how identity markers such as race and gender shape who is empowered or undermined in conspiratorial narratives, and how creators construct and circulate “evidence” to support their claims. We find that American ConspiracyTok is populated largely by young, non-White, and/or female creators who challenge the stereotype of the White, male conspiracy theorist. These creators interpellate audiences through visible identity markers, fostering a sense of intimacy and trust. Marginalized groups are often cast as victims, while institutions like science, government, and media are portrayed as villains. Creators construct legitimacy through visual media, personal anecdotes, deep lore, and remixing fictional and mainstream texts—engaging in a form of populist knowledge production within a generous epistemology that welcomes divergent truths and alternative worldviews. These practices blur the lines between entertainment and ideology, often mimicking academic, or journalistic knowledge production while rejecting institutional authority. While ConspiracyTok can serve as a form of standpoint epistemology that empowers minoritized creators and critiques systemic injustice, it can just as easily reinforce bias and spread disinformation. ConspiracyTok is a site of vernacular theorizing where epistemology and identity are deeply entangled, offering both a critique of mainstream power and a cautionary tale about the populist appeal of conspiratorial thinking.",
+      "keywords": [],
+      "doi": "10.1177/20563051251357483",
+      "doi_url": "https://doi.org/10.1177/20563051251357483",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025",
+      "citation_count": 8,
+      "reference_count": 72,
+      "venue": "Social Media + Society",
+      "authors": [
+        "Alice Marwick",
+        "Courtlyn Pippert",
+        "Katherine Furl",
+        "Elaine Schnabel"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
+    }
   },
   "7dcc1e1bdf64dcc3": {
     "entry_key": "Simeone2025-vo",
@@ -9287,11 +9342,11 @@
   "7063d301570ced8a": {
     "entry_key": "Colombo2026-hw",
     "entry_title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
-    "cached_at": "2026-12-09T19:11:16.750678",
+    "cached_at": "2026-12-17T06:23:18.141109",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Colombo2026-hw | No DOI available | Title length: 128 chars | Authors: Colombo, Arianna, Bordignon, Margherita... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T19:11:16.750685"
+    "last_failure_at": "2026-12-17T06:23:18.141116"
   },
   "ab771f349e18d080": {
     "entry_key": "Heft2026-xm",
@@ -9725,6 +9780,34 @@
       "is_open_access": null,
       "source": "crossref",
       "confidence_score": 0.823076923076923
+    }
+  },
+  "759176db86fc15b9": {
+    "entry_key": "Matias2026-xi",
+    "entry_title": "Why science needs a new deal with technology companies",
+    "cached_at": "2026-12-17T06:22:40.570477",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1038/d41586-026-04047-2",
+      "doi_url": "https://doi.org/10.1038/d41586-026-04047-2",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-24",
+      "citation_count": 0,
+      "reference_count": 14,
+      "venue": "Nature",
+      "authors": [
+        "J. Nathan Matias",
+        "Rebekah Tromble",
+        "Alondra Nelson",
+        "David Lazer"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.83
     }
   }
 }
