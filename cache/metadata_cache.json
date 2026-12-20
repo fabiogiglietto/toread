@@ -9840,5 +9840,14 @@
       "source": "openalex",
       "confidence_score": 0.708695652173913
     }
+  },
+  "d34270a5a3eaa121": {
+    "entry_key": "Recuero2026-kx",
+    "entry_title": "Resilience through adaptation: The evolving storyline of disinformation narratives",
+    "cached_at": "2026-12-20T14:56:21.259125",
+    "metadata": null,
+    "failed": true,
+    "failure_reason": "Could not enrich entry: Recuero2026-kx | No DOI available | Title length: 82 chars | Authors: Recuero, R, Vinhas, O... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
+    "last_failure_at": "2026-12-20T14:56:21.259131"
   }
 }
