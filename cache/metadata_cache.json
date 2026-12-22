@@ -9849,5 +9849,32 @@
     "failed": true,
     "failure_reason": "Could not enrich entry: Recuero2026-kx | No DOI available | Title length: 82 chars | Authors: Recuero, R, Vinhas, O... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
     "last_failure_at": "2026-12-20T14:56:21.259131"
+  },
+  "99f03997ee8932b9": {
+    "entry_key": "Zeng2026-mw",
+    "entry_title": "Detecting coordinated inauthentic behavior via behavioral language modeling of narrative-structural co-evolution",
+    "cached_at": "2026-12-22T12:15:41.566002",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1109/tcss.2026.3758239",
+      "doi_url": "https://doi.org/10.1109/tcss.2026.3758239",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026",
+      "citation_count": 0,
+      "reference_count": 0,
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "authors": [
+        "Yuanyuan Zeng",
+        "Dan Shao",
+        "Yang Xu"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8428571428571427
+    }
   }
 }
