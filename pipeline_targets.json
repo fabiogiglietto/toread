@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "fabiogiglietto/toread",
+    "workflow": "update_feed.yml",
+    "cron_max_days": 1,
+    "path": "output/feed.json",
+    "output_max_days": 10,
+    "input_hint": "Paperpile export URL or the Slack ingest",
+    "measured": "max gap / window: 0.4d / 19d"
+  },
+  {
+    "repo": "fabiogiglietto/mine-toread",
+    "workflow": "update_feed.yml",
+    "cron_max_days": 1,
+    "path": "output/feed.json",
+    "output_max_days": 10,
+    "input_hint": "Paperpile export URL or the Slack ingest",
+    "measured": "max gap / window: 0.4d / 23d"
+  },
+  {
+    "repo": "fabiogiglietto/fg-zettelkasten",
+    "workflow": "update-vault.yml",
+    "cron_max_days": 4,
+    "path": "vault",
+    "output_max_days": 10,
+    "input_hint": "the toread feed (no new papers are reaching the vault)",
+    "measured": "max gap / window: 3.0d / 83d"
+  },
+  {
+    "repo": "fabiogiglietto/mine-zettelkasten",
+    "workflow": "update-vault.yml",
+    "cron_max_days": 4,
+    "path": "vault",
+    "output_max_days": 10,
+    "input_hint": "the mine-toread feed (no new papers are reaching the vault)",
+    "measured": "max gap / window: 2.0d / 40d"
+  },
+  {
+    "repo": "fabiogiglietto/research-radio",
+    "workflow": "check_papers.yml",
+    "cron_max_days": 7,
+    "path": "docs/episodes.json",
+    "output_max_days": 14,
+    "input_hint": "the vault summaries the podcast is built from",
+    "measured": "max gap / window: 5.0d / 85d"
+  },
+  {
+    "repo": "fabiogiglietto/fabiogiglietto.github.io",
+    "workflow": "update-site.yml",
+    "cron_max_days": 3,
+    "path": null,
+    "output_max_days": 5,
+    "input_hint": "the collect step's upstream sources",
+    "measured": "max gap / window: 2.1d / 99d"
+  }
+]

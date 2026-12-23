@@ -74,6 +74,7 @@ def load_config(config_path: str = "config.yml") -> Dict[str, Any]:
     """Load configuration from YAML file with environment variable substitution.
 
     Supports ${VAR} syntax for environment variable substitution in config values.
+    An unset variable becomes an empty string, so optional settings read as unset.
 
     Args:
         config_path: Path to the config file
@@ -109,7 +110,7 @@ def _substitute_env_vars(obj: Any) -> Any:
         pattern = r'\$\{([^}]+)\}'
         def replace(match):
             var_name = match.group(1)
-            return os.environ.get(var_name, match.group(0))
+            return os.environ.get(var_name, '')
         return re.sub(pattern, replace, obj)
     return obj
 

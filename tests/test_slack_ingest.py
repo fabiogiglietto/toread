@@ -654,6 +654,28 @@ def test_success_reply_links_the_note(tmp_path):
     assert "https://example.org/Papers/Smith2026-sl" in reply
 
 
+def test_success_reply_without_a_note_site_has_no_link(tmp_path):
+    """No SLACK_NOTE_BASE_URL: confirm the paper, promise no note."""
+    resolver = MagicMock(spec=PaperResolver)
+    resolver.resolve.return_value = ResolvedPaper(
+        doi="10.1/x", title="A Distinct New Paper", authors=["Jane Smith"],
+        year="2026", source="crossref",
+    )
+    ingestor, slack, _, _ = _build_ingestor(tmp_path, resolver=resolver)
+    ingestor.config.note_base_url = ""
+    slack.fetch_history.return_value = [{
+        "ts": "100.0",
+        "text": "#zettelkasten please add 10.1/x",
+        "user": "U1",
+        "files": [{"mimetype": "application/pdf",
+                   "url_private_download": "https://files.slack.com/x.pdf"}],
+    }]
+    assert ingestor.run().get("added") == 1
+    reply = slack.post_thread_reply.call_args.args[2]
+    assert reply.startswith("✅ Added as `Smith2026-sl")
+    assert "http" not in reply and "note" not in reply
+
+
 def test_from_arxiv_uses_client_results(monkeypatch):
     """_from_arxiv must use arxiv.Client().results() — Search.results() was
     removed in arxiv>=3, which silently broke arxiv metadata resolution."""
@@ -847,6 +869,7 @@ def test_titled_ingest_still_promises_note(tmp_path):
     )
     ingestor, slack, drive, unpaywall = _build_ingestor(tmp_path,
                                                         resolver=resolver)
+    ingestor.config.note_base_url = "https://example.org/Papers"
     slack.fetch_history.return_value = [
         {
             "ts": "100.0",

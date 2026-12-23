@@ -87,29 +87,23 @@ class Target(NamedTuple):
 # cron_max_days is calibrated per workflow against the widest gap actually
 # observed between successful scheduled runs — GitHub drops scheduled ticks
 # under load, so a daily cron routinely skips a day or two and "one missed
-# run" of margin is not margin at all. Measured 2026-08-10 (comments give the
-# observed max gap and the window it was measured over); re-measure before
-# tightening any of these.
-TARGETS = [
-    Target("fabiogiglietto/toread", "update_feed.yml", 1,          # 0.4d / 19d
-           "output/feed.json", 10,
-           "Paperpile export URL or the Slack ingest"),
-    Target("fabiogiglietto/mine-toread", "update_feed.yml", 1,     # 0.4d / 23d
-           "output/feed.json", 10,
-           "Paperpile export URL or the Slack ingest"),
-    Target("fabiogiglietto/fg-zettelkasten", "update-vault.yml", 4,  # 3.0d / 83d
-           "vault", 10,
-           "the toread feed (no new papers are reaching the vault)"),
-    Target("fabiogiglietto/mine-zettelkasten", "update-vault.yml", 4,  # 2.0d / 40d
-           "vault", 10,
-           "the mine-toread feed (no new papers are reaching the vault)"),
-    Target("fabiogiglietto/research-radio", "check_papers.yml", 7,  # 5.0d / 85d
-           "docs/episodes.json", 14,
-           "the vault summaries the podcast is built from"),
-    Target("fabiogiglietto/fabiogiglietto.github.io", "update-site.yml", 3,  # 2.1d / 99d
-           None, 5,
-           "the collect step's upstream sources"),
-]
+# run" of margin is not margin at all. Measured 2026-08-10 (each
+# entry's "measured" gives the observed max gap and the window it was measured
+# over); re-measure before tightening any of these.
+#
+# The targets themselves describe one deployment, so they live in
+# pipeline_targets.json at the repo root ("measured" is a note, not read here).
+TARGETS_FILE = Path(__file__).resolve().parents[1] / "pipeline_targets.json"
+
+
+def load_targets(path: Path = TARGETS_FILE) -> list[Target]:
+    if not path.exists():
+        return []
+    return [Target(**{field: row[field] for field in Target._fields})
+            for row in json.loads(path.read_text(encoding="utf-8"))]
+
+
+TARGETS = load_targets()
 
 
 def _get(url: str):
@@ -492,6 +486,12 @@ def hold_until_confirmed(findings: list[Finding],
 
 
 def main() -> int:
+    if not TARGETS:
+        # Watching nothing must not look like "all healthy".
+        print(f"No targets: {TARGETS_FILE.name} is missing or empty. "
+              "List the repos to watch there, or disable this workflow.")
+        return 1
+
     raw = os.environ.get("MAX_AGE_OVERRIDE_DAYS")
     override = float(raw) if raw not in (None, "") else None
     findings = []
