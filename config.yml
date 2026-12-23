@@ -35,7 +35,9 @@ unpaywall:
 paperpile:
   # Paperpile folder/library settings
   folder_path: "/To Read"  # Specific folder within Paperpile library
-  export_url: "https://paperpile.com/eb/fsrPlkfsoH"
+  # The export link gives anyone your library, so it is not kept here: CI reads
+  # it from the PAPERPILE_EXPORT_URL repo secret.
+  export_url: ""
   # Local cache settings
   local_cache: "data/paperpile_export.bib"
   auto_sync: true
@@ -68,7 +70,7 @@ api:
   openalex:
     enabled: true
     base_url: "https://api.openalex.org/works"
-    email: "fabio.giglietto@uniurb.it"  # For polite pool access (faster responses)
+    email: "${OPENALEX_EMAIL}"  # For polite pool access (faster responses); optional
     rate_limit: 0.1  # 10 requests per second allowed
     timeout: 15
 

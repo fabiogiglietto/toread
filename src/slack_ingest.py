@@ -59,9 +59,9 @@ DEFAULT_FEED = "output/feed.json"
 # Base URL of the downstream zettelkasten's per-paper notes. The note filename
 # is the bibkey, so `<base>/<bibkey>` is the note's permalink — known already at
 # ingest time, even though the page goes live a few minutes later (after the
-# downstream `update` + site deploy). Overridable via SLACK_NOTE_BASE_URL
-# (the team fork points it at mine-zettelkasten).
-DEFAULT_NOTE_BASE_URL = "https://fabiogiglietto.github.io/fg-zettelkasten/Papers"
+# downstream `update` + site deploy). Set per deployment via
+# SLACK_NOTE_BASE_URL; without it the success reply carries no note link.
+DEFAULT_NOTE_BASE_URL = ""
 
 
 # ---- Duplicate detection --------------------------------------------------
@@ -1421,12 +1421,12 @@ class SlackIngestor:
                 # note's permalink (filename = bibkey); it goes live a few
                 # minutes later, once the downstream `update` builds the note
                 # and the site deploys.
-                note_url = f"{self.config.note_base_url.rstrip('/')}/{bibkey}"
-                self.slack.post_thread_reply(
-                    channel, ts,
-                    f"✅ Added as `{bibkey}`. Your note will be ready in a few "
-                    f"minutes: {note_url}",
-                )
+                reply = f"✅ Added as `{bibkey}`."
+                base = self.config.note_base_url.rstrip('/')
+                if base:
+                    reply += (" Your note will be ready in a few "
+                              f"minutes: {base}/{bibkey}")
+                self.slack.post_thread_reply(channel, ts, reply)
             else:
                 # Be honest instead of promising a note that will never come:
                 # title-less entries are excluded from output/feed.json, so no

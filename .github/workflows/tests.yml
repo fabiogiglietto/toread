@@ -4,10 +4,13 @@ on:
   pull_request:
     paths:
       - 'src/**'
+      - 'scripts/**'
       - 'tests/**'
       - 'schema/**'
+      - 'config.yml'
+      - 'pipeline_targets.json'
       - 'requirements*'
-      - '.github/workflows/tests.yml'
+      - '.github/workflows/**'
   push:
     branches: [ main ]
     paths:

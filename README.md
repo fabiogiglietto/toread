@@ -46,7 +46,7 @@ mkdir -p data output logs cache
 1. **Set up your Paperpile export URL:**
    - In Paperpile, go to your "To Read" folder
    - Export as BibTeX and copy the permanent URL
-   - Update `paperpile.export_url` in config.yml
+   - Store it as the `PAPERPILE_EXPORT_URL` repo secret. Do not commit it: the link gives anyone your library
 
 2. **Configure API access (optional but recommended):**
 
@@ -485,7 +485,23 @@ ToRead includes several security measures:
 | Variable | Purpose |
 |----------|---------|
 | `SEMANTIC_SCHOLAR_API_KEY` | Semantic Scholar API authentication |
-| `OPENALEX_EMAIL` | OpenAlex "polite pool" access (faster responses) |
+| `OPENALEX_EMAIL` | OpenAlex "polite pool" access (faster responses). In CI, falls back to the `UNPAYWALL_EMAIL` secret |
+
+### Running your own instance
+
+This repository is also a live deployment. In a copy, replace the contents of
+`data/`, `output/` and `cache/`, and set these (Settings → Secrets and variables
+→ Actions). Nothing falls back to this deployment's values.
+
+| Setting | Kind | Without it |
+|---------|------|------------|
+| `PAPERPILE_EXPORT_URL` | secret | the feed run stops with an error |
+| `PIPELINE_DISPATCH_REPO` | variable | no downstream repo is notified; the run shows a warning |
+| `SLACK_NOTE_BASE_URL` | variable | the Slack reply has no note link |
+| `OPENALEX_EMAIL` or `UNPAYWALL_EMAIL` | secret | slower OpenAlex access |
+
+`pipeline_targets.json` lists the repos `pipeline-health.yml` watches: put your
+own there, or disable that workflow.
 
 ## Troubleshooting
 
