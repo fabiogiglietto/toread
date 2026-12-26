@@ -56,7 +56,7 @@ deployable.
 | fg-zettelkasten : summarize| feed, Paperpile Drive PDFs                                      | `data/summaries/<key>.json`           |
 | research-radio             | feed, fg-zettelkasten summaries, Drive PDFs                     | `docs/episodes.json` + audio Releases |
 | github.io                  | feed, research-radio episodes                                   | the website                           |
-| fg-zettelkasten : update   | feed, summaries, research-radio episodes, github.io topics      | `vault/` notes + Slack digest         |
+| fg-zettelkasten : update   | feed, summaries, research-radio episodes, github.io topics      | `vault/` notes + Slack digest + social posts (Mastodon / Threads / LinkedIn / Bluesky, after the Pages deploy) |
 
 Everything joins on the paper's BibTeX key (`bibtex:AuthorYear-xx`). The feed
 contract is specified in `SCHEMA.md`.
