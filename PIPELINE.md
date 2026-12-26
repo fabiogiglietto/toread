@@ -46,17 +46,22 @@ fg-zettelkasten : update      summaries + episodes + topics -> vault notes + Sla
 ```
 
 Each stage consumes the **published artifacts** of the stages above it —
-fetched live from GitHub (raw URLs, the Contents API, or Releases), never from
-a local sibling working copy. This keeps the repos decoupled and independently
-deployable.
+fetched live from GitHub (raw URLs, the Contents API, a repo tarball, Releases,
+or research-radio's Pages site), never from a local sibling working copy. This
+keeps the repos decoupled and independently deployable.
 
 | Stage                      | Consumes                                                        | Produces                              |
 |----------------------------|-----------------------------------------------------------------|---------------------------------------|
 | toread                     | Paperpile BibTeX exports (To Read + Classics) + Slack `#zettelkasten` suggestions | `output/feed.json`                    |
 | fg-zettelkasten : summarize| feed, Paperpile Drive PDFs                                      | `data/summaries/<key>.json`           |
-| research-radio             | feed, fg-zettelkasten summaries, Drive PDFs                     | `docs/episodes.json` + audio Releases |
-| github.io                  | feed, research-radio episodes                                   | the website                           |
-| fg-zettelkasten : update   | feed, summaries, research-radio episodes, github.io topics      | `vault/` notes + Slack digest + social posts (Mastodon / Threads / LinkedIn / Bluesky, after the Pages deploy) |
+| research-radio             | feed, fg-zettelkasten summaries, vault notes †, github.io `own-publications.json` †, Drive PDFs + open-access PDFs (own papers) | `docs/episodes.json` + audio Releases |
+| github.io                  | feed, research-radio episodes, fg-zettelkasten `data/state.json` † and own-paper notes † | the website, topic signals, `public/data/own-publications.json` |
+| fg-zettelkasten : update   | feed, summaries, research-radio episodes, github.io `own-publications.json`, github.io topic signals (recluster runs only) | `vault/` notes + Slack digest + social posts (Mastodon / Threads / LinkedIn / Bluesky, after the Pages deploy) |
+
+† Read against the run order: the producer runs *later* in the chain, so the
+consumer sees what the previous run published. These reads trigger nothing and
+add no hop to the chain. [Changing the contract](#changing-the-contract) lists
+every cross-repo read and what each consumer depends on.
 
 Everything joins on the paper's BibTeX key (`bibtex:AuthorYear-xx`). The feed
 contract is specified in `SCHEMA.md`.
@@ -227,9 +232,10 @@ Differences from the fg chain, all deliberate:
   credentials** (`GOOGLE_OAUTH_*`) into a My-Drive inbox folder, instead of the
   fg chain's service account; mine-zettelkasten reads that folder via
   `SLACK_INBOX_DRIVE_FOLDER_ID`.
-- Both mine repos still read `research-radio` episodes and
-  `own-publications.json` where relevant, since the team corpus was seeded from
-  the fg one.
+- **Still reads three fg-chain outputs.** mine-zettelkasten reads
+  research-radio's `docs/episodes.json`, and github.io's `own-publications.json`
+  and topic signals, since the team corpus was seeded from the fg one.
+  mine-toread reads none of them.
 
 The forks are maintained as **config-diff forks**: code changes land in
 `toread` / `fg-zettelkasten` (behind config flags defaulting to fg behavior)
@@ -240,13 +246,47 @@ feature code directly in a mine repo.
 
 ## Changing the contract
 
-The pipeline's APIs are the published artifacts:
+The pipeline's APIs are the published artifacts. Each is read by the repos
+listed here, so check all of them before changing it:
+
+| Artifact | Producer | Consumers |
+|----------|----------|-----------|
+| `output/feed.json` | toread | research-radio, github.io, fg-zettelkasten |
+| `output/feed.json` | mine-toread | mine-zettelkasten |
+| `data/summaries/<key>.json` | fg-zettelkasten | research-radio |
+| `vault/Papers/<key>.md` | fg-zettelkasten | research-radio (all notes), github.io (own-paper notes) |
+| `data/state.json` | fg-zettelkasten | github.io |
+| `docs/episodes.json` | research-radio | github.io (from the Pages site), fg-zettelkasten, mine-zettelkasten |
+| `public/data/own-publications.json` | github.io | research-radio, fg-zettelkasten, mine-zettelkasten |
+| topic signals | github.io | fg-zettelkasten, mine-zettelkasten |
+
+What the consumers depend on:
 
 - **`output/feed.json`** — JSON Feed + `_academic` extensions; see `SCHEMA.md`.
-- **`data/summaries/<key>.json`** — fg-zettelkasten structured summaries;
-  research-radio reads the fields `key_claims`, `contributions`, `methods`,
-  `findings`, `framing` as a script scaffold.
-- **`docs/episodes.json`** — research-radio episode metadata + audio URLs.
+- **`data/summaries/<key>.json`** — structured summaries. research-radio reads
+  `key_claims`, `contributions`, `methods`, `findings`, `framing` as a script
+  scaffold, and `abstract`, `key_claims`, `findings` to rank related papers.
+- **`vault/Papers/<key>.md`** — research-radio reads the frontmatter
+  (`bibtex_key`, `title`, `authors`, `year`, `doi`, `topics`, `superseded_by`)
+  and the wikilinks under `## Connections`, to link an episode to papers the
+  show has covered. github.io reads the notes marked `kind: own` (`title`,
+  `year`, `doi`, and the `Summary`, `Key Contributions` and `Findings` sections)
+  to ground generated text about the author's research. Renaming a section
+  heading is therefore a breaking change.
+- **`data/state.json`** — github.io reads `note_path`, `topics`,
+  `podcast_linked` and `content_hash` from each `papers` entry, to link papers
+  to their notes and find the own-paper ones.
+- **`docs/episodes.json`** — episode metadata + audio URLs.
+- **`public/data/own-publications.json`** — the author's own papers, in the same
+  JSON Feed shape as `feed.json` but from a different producer, so
+  `schema/feed.schema.json` does not cover it. research-radio and the vaults
+  need `_academic.open_access_pdf_url`: a paper without it gets no note, and no
+  episode unless its PDF is in the Paperpile Drive folder.
+- **Topic signals** — `_data/projects.yml`, `_data/publications.yml`,
+  `_data/teaching.yml`, `_data/news.yml`, `scripts/config.js` and
+  `scripts/data/bio-seed.md`. The vaults build their topic register from the
+  raw text on recluster runs only (weekly, or started by hand). The file list is
+  `inputs.github_io_signals` in each vault's `config.yml`.
 
 Additive changes are safe; renaming/removing a field or changing the `id`
 format is breaking — update the relevant doc and all consumers before

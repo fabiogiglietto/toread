@@ -10,8 +10,8 @@ A second input path lets team members suggest papers from the `#toread` Slack ch
 
 ## Pipeline position
 
-ToRead is the **root** of a four-repo pipeline:
-`toread` → `research-radio` → `fabiogiglietto.github.io` → `fg-zettelkasten`.
+ToRead is the **root** of a four-repo pipeline, in which `fg-zettelkasten` runs twice:
+`toread` → `fg-zettelkasten` (`summarize`) → `research-radio` → `fabiogiglietto.github.io` → `fg-zettelkasten` (`update`).
 Its `output/feed.json` is the published API for the three downstream repos.
 
 - `PIPELINE.md` — the cross-repo dependency DAG and orchestration model.
